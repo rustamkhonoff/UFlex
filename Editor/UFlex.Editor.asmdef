@@ -1,0 +1,7 @@
+{
+  "name": "UFlex.Editor",
+  "rootNamespace": "UFlex.Editor",
+  "references": ["UFlex", "UnityEngine.UI", "Unity.TextMeshPro"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}

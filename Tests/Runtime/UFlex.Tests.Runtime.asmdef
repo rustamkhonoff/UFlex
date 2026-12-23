@@ -1,0 +1,19 @@
+{
+  "name": "UFlex.Tests.Runtime",
+  "rootNamespace": "UFlex.Tests",
+  "references": [
+    "UFlex",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "UnityEngine.TestRunner"
+  ],
+  "includePlatforms": [],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}

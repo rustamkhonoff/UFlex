@@ -1,0 +1,7 @@
+{
+  "name": "UFlex",
+  "rootNamespace": "UFlex",
+  "references": ["UnityEngine.UI", "Unity.TextMeshPro"],
+  "allowUnsafeCode": true,
+  "autoReferenced": true
+}

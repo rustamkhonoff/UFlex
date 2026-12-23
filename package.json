@@ -1,0 +1,15 @@
+{
+  "name": "com.rustamkhonoff.uflex",
+  "version": "0.1.0",
+  "displayName": "UFlex",
+  "description": "Flexbox layout for uGUI and TextMeshPro on top of the Yoga layout engine.",
+  "unity": "6000.0",
+  "author": {
+    "name": "rustamkhonoff",
+    "url": "https://github.com/rustamkhonoff"
+  },
+  "documentationUrl": "https://github.com/rustamkhonoff/UFlex#readme",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  }
+}
